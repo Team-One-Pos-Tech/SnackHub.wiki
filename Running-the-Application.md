@@ -38,6 +38,3 @@ So, `please, make sure you have docker and docker compose installed at your envi
 
     PowerShell -ExecutionPolicy Bypass -File .\deploy_kubernetes.ps1
 </details>
-
-## Application folder Structure
-<details>
