@@ -1,5 +1,3 @@
-## Running the Application
-
 This application is a webapi, based on `dotnet core`, to make it easy to execute it, it makes use of `docker/docker compose`.
 So, `please, make sure you have docker and docker compose installed at your environment`.
 
