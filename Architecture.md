@@ -1,4 +1,4 @@
-# Application Architecture
+# Application
 
 
 ![App Architecture](https://i.ibb.co/Xp1z7GV/app-arch.png)
@@ -13,7 +13,7 @@ When selecting a database for our .NET C# project, MongoDB stands out as an idea
 
 
 
-# Kubernetes Cloud Architecture
+# Kubernetes Cloud
 
 The application is designed to be deployed on a Kubernetes cluster, it is a simple architecture, but it is enough to show how it can be done. 
 The architecture is composed of the following services:
