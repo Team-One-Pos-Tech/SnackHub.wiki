@@ -1,5 +1,13 @@
 # Application
+In software development, maintaining a robust and adaptable codebase is paramount to ensuring long-term success and ease of maintenance. Clean Architecture, introduced by Robert C. Martin (Uncle Bob), provides a comprehensive framework for achieving this goal. <br>
 
+There is some methodologies and practices applied with this approach.
+
+- Clean code
+- Scream architecture
+- SOLID principles
+- Notification Validators
+- TDD - Test Drive Development
 
 ![App Architecture](https://i.ibb.co/Xp1z7GV/app-arch.png)
 
@@ -11,7 +19,7 @@ When selecting a database for our .NET C# project, MongoDB stands out as an idea
 - Scalability and Performance: MongoDB is designed to scale horizontally by adding more servers to handle increased load and larger datasets.
 - Rich Query Language: MongoDB's query language is powerful and expressive, allowing for complex queries, indexing, and aggregation operations.
 
-
+We understand that the database system is just a means to persist data, and it is not the main focus of a system.
 
 # Kubernetes Cloud
 
