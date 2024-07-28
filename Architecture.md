@@ -22,10 +22,19 @@ When selecting a database for our .NET C# project, MongoDB stands out as an idea
 We understand that the database system is just a means to persist data, and it is not the main focus of a system.
 
 # Kubernetes Cloud
+Kubernetes has become the de facto standard for container orchestration, providing a powerful platform for automating deployment, scaling, and management of containerized applications. 
 
 The application is designed to be deployed on a Kubernetes cluster, it is a simple architecture, but it is enough to show how it can be done. 
-The architecture is composed of the following services:
-
-- AKS - Azure Kubernetes Services
+The architecture is composed of the following resources:
+- Pod
+- ReplicaSet
+- Deployment
+- StatefulSet
+- Service
+- ConfigMap
+- PersistentVolume
+- PersistentVolumeClaim 
+- HorizontalPodAutoscaler
+- Volume
 
 ![K8s Cloud Architecture](https://i.ibb.co/wsv1sgj/Snack-Hub-K8s-Architecture.png)
