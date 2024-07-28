@@ -1,3 +1,9 @@
+# Application Architecture
+
+
+![App Architecture](https://i.ibb.co/Xp1z7GV/app-arch.png)
+
+
 # Database
 When selecting a database for our .NET C# project, MongoDB stands out as an ideal choice due to its robust features and alignment with our project requirements. MongoDB is a NoSQL database known for its flexibility, scalability, and ease of integration with modern application architectures. The decision to use MongoDB is driven by several compelling reasons.
 
