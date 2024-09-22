@@ -1,25 +1,23 @@
+## Architecture Introduction
+SnackHub Authentication leverages AWS Cognito Identity Provider for user management, utilizing a User Pool to store user data. AWS Lambda functions handle the key authentication flows: SignUp and SignIn. For each operation, a separate Lambda function is used to ensure modularity and scalability.
 
-
-# Architecture
-The SnackHub Authentication uses AWS Cognito Identity provider as Users Pool, with that, as well used AWS lambdas to manage the authentication steps Sign and SignUp, for that we have a function lambda for each one.
-Through an Infrastructure Gateway, our application consumes the lambdas and returns a token product to the user to access the API endpoints. 
+The application's Infrastructure Gateway interacts with these Lambdas to authenticate users. Upon successful authentication, a token is generated and returned to the user, allowing them to access protected API endpoints.
 
 ![{177C8761-7926-47D7-AE26-00355BFF89B5}](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExenY3emlxM3YwNXVwYThnaTV6emNzeDNqa3hwd3k3b3BxbnRoMDE4eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/dwqnONn5DMe2rbZEj8/giphy.gif)
 
-To access API endpoints, you need to Authorize with a token that should be acquired from /SignIn endpoint for the user already registered. 
-If your user is not registered yet, use /SingUp
+## API Access Flow
+To access protected API endpoints, the user must provide a token, which is obtained via the /SignIn endpoint after successful authentication.
+If the user is not yet registered, they must first use the /SignUp endpoint.
+Once a user is successfully registered, their data is saved in AWS Cognito and replicated in the application's internal database to facilitate user management and enhance operational efficiency.
 
-When the user is registered, the data is saved on AWS Cognito Provider and a copy in you application Database to correct and easy management of the user through the application works.  
-
-## **User workflow**
-
-1. User register with your data
-2. User request a SignIn, and receive a authentication token
-3. User uses the token to access the API endpoints. 
+## User Workflow
+The user registers with their data via the SignUp endpoint.
+The user requests authentication through the SignIn endpoint, receiving an authentication token.
+The user provides the token to access API endpoints.
 
 ![{177C8761-7926-47D7-AE26-00355BFF89B5}](https://github.com/user-attachments/assets/7d7e623a-6340-4f47-b0d7-0fa33e99b68f)
 
-## **How to sign in without identification?**
-Just use CPF value empty on /SignIn endpoint
+## How to Sign In Without Identification
+To sign in without an identification document, submit an empty CPF value in the request body when calling the /SignIn endpoint.
 
 ![{85D302D2-04E7-4538-85E4-1A9B4AC79215}](https://github.com/user-attachments/assets/6bf78eb0-c43e-4237-80cd-a3ef4360af17)
