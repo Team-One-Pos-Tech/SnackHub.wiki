@@ -24,4 +24,5 @@ To sign in without an identification document, submit an empty CPF value in the 
 
 ## Resources
 [Sign In Lambda](https://github.com/Team-One-Pos-Tech/SnackHub.Lambda.Auth)
+
 [Sign Up Lambda](https://github.com/Team-One-Pos-Tech/SnackHub.Lambda.SignUp)
