@@ -21,3 +21,7 @@ The user provides the token to access API endpoints.
 To sign in without an identification document, submit an empty CPF value in the request body when calling the /SignIn endpoint.
 
 ![{85D302D2-04E7-4538-85E4-1A9B4AC79215}](https://github.com/user-attachments/assets/6bf78eb0-c43e-4237-80cd-a3ef4360af17)
+
+## Resources
+[Sign In Lambda](https://github.com/Team-One-Pos-Tech/SnackHub.Lambda.Auth)
+[Sign Up Lambda](https://github.com/Team-One-Pos-Tech/SnackHub.Lambda.SignUp)
