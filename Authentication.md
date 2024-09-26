@@ -7,13 +7,15 @@ The application's Infrastructure Gateway interacts with these Lambdas to authent
 
 ## API Access Flow
 To access protected API endpoints, the user must provide a token, which is obtained via the /SignIn endpoint after successful authentication.
-If the user is not yet registered, they must first use the /SignUp endpoint.
+
+If the user is not yet registered, they must first use the `/SignUp` endpoint.
+
 Once a user is successfully registered, their data is saved in AWS Cognito and replicated in the application's internal database to facilitate user management and enhance operational efficiency.
 
 ## User Workflow
-The user registers with their data via the SignUp endpoint.
-The user requests authentication through the SignIn endpoint, receiving an authentication token.
-The user provides the token to access API endpoints.
+1. The user registers with their data via the `SignUp` endpoint.
+1. The user requests authentication through the `SignIn` endpoint, receiving an authentication token.
+1. The user provides the token to access API endpoints.
 
 ![{177C8761-7926-47D7-AE26-00355BFF89B5}](https://github.com/user-attachments/assets/7d7e623a-6340-4f47-b0d7-0fa33e99b68f)
 
